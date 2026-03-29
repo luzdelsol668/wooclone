@@ -2,7 +2,7 @@ services:
   chatwoot:
     build:
       context: .
-      dockerfile: Dockerfile
+      dockerfile: docker/Dockerfile
     image: my-chatwoot:custom
     depends_on:
       - postgres
@@ -47,7 +47,7 @@ services:
   sidekiq:
     build:
       context: .
-      dockerfile: Dockerfile
+      dockerfile: docker/Dockerfile
     image: my-chatwoot:custom
     depends_on:
       - postgres
